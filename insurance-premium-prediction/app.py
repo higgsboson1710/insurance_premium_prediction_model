@@ -6,7 +6,7 @@ from schema.prediction_response import PredictionResponse
 import pickle
 import pandas as pd
 
-
+#Assigning a object
 app = FastAPI()
 
        
